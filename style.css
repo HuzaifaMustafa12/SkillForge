@@ -1,0 +1,237 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    align-items: center;
+    background-color: #0b0b0b;
+}
+
+.navbar img{
+    width: 150px;
+}
+
+.btn {
+    background-color: black;
+    padding: 10px 40px;
+}
+
+.intro {
+    padding: 50px;
+    background-image: url('skillforge_cover.jfif');
+    height: 60vh;
+}
+
+.intro h1 {
+    font-size: 40px;
+}
+
+.intro p {
+    font-size: 20px;
+}
+
+.btn2 {
+    background-color: black;
+    padding: 10px 150px;
+    display: block;
+}
+
+.btn3 {
+    margin-top: 30px;
+    border: 2px solid white;
+    border-radius: 1px;
+    padding: 10px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #525151;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    margin-top: -50px;
+    gap: 50px;
+    padding: 20px;
+}
+
+.card1 {
+    background-color: black;
+    border: 4px solid gray;
+    height: 50vh;
+    width: 250px;
+    text-align: center;
+    color: #8A8A7A;
+    padding: 20px;
+}
+
+.card1 h2 {
+    color: #C8C8C8;
+    font-size: 15px;
+}
+
+.card2 {
+    background-color: black;
+    border: 4px solid gray;
+    height: 50vh;
+    width: 250px;
+    text-align: center;
+    color: #8A8A7A;
+    padding: 20px;
+}
+
+.card2 h2 {
+    color: #C8C8C8;
+    font-size: 15px;
+}
+
+.card3 {
+    background-color: black;
+    border: 4px solid gray;
+    height: 50vh;
+    width: 250px;
+    text-align: center;
+    color: #8A8A7A;
+    padding: 20px;
+}
+
+.card3 h2 {
+    color: #C8C8C8;
+    font-size: 15px;
+}
+
+.card4 {
+    background-color: black;
+    border: 4px solid gray;
+    height: 50vh;
+    width: 250px;
+    text-align: center;
+    color: #8A8A7A;
+    padding: 20px;
+}
+
+.card4 h2 {
+    color: #C8C8C8;
+    font-size: 15px;
+}
+
+.btn4 {
+    background-color: #5A7886;
+    border-radius: 4px;
+    padding: 7px;
+    border: none;
+}
+
+.btn5 {
+    background-color: #E8935A;
+    border-radius: 4px;
+    padding: 7px;
+    border: none;
+}
+
+.btn6 {
+    background-color: #88D5E7;
+    border-radius: 4px;
+    padding: 7px;
+    border: none;
+}
+
+.btn7 {
+    background-color: #62A1C0;
+    border-radius: 4px;
+    padding: 7px;
+    border: none;
+}
+
+
+.columns{
+    background-color: #5A7886;
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    gap: 30px;
+}
+
+.left{
+    padding: 60px 170px;
+}
+
+.left img{
+    width: 100px;
+}
+
+.right{
+    padding: 30px;
+    line-height: 0.9;
+}
+
+.head1{
+    font-size: 20px;
+}
+
+.right h4{
+    font-size: 25px;
+}
+
+.right p{
+    line-height: 1.2;
+}
+
+
+.btn8{
+    background-color: black;
+    border-radius: 8px;
+    padding: 10px 30px;
+    font-size: 17px;
+    color: #B5B2AB;
+}
+
+.scdcolumns{
+    background-color: #5A7886;
+    height: 75vh;
+    margin-top: 40px;
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+    line-height: 0.5;
+}
+
+.gap{
+    padding: 3px;
+}
+
+.left1 h2{
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.left1 p{
+    font-size: 17px;
+}
+
+.mid h2{
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.mid p{
+    font-size: 17px;
+}
+
+.right1 h2{
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.right1 p{
+    font-size: 19px;
+    line-height: 0.7;
+}
+
+.foot{
+    text-align: center;
+    padding: 5px;
+    font-size: 15px;
+}
